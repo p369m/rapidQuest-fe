@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.app-container {
+  display: flex;
+  height: 100vh;
+}
+
+.chat-list {
+  width: 30%;
+  background-color: #f0f0f0;
+  border-right: 1px solid #ddd;
+  overflow-y: auto;
+}
+
+.chat-list-item {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  cursor: pointer;
+}
+
+.chat-list-item.active {
+  background-color: #ddd;
+}
+
+.chat-window {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-header {
+  background-color: #f8f8f8;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.chat-messages {
+  flex: 1;
+  padding: 10px;
+  overflow-y: auto;
+  background-color: #e5ddd5;
+}
+
+.message-bubble {
+  max-width: 60%;
+  padding: 8px;
+  margin-bottom: 5px;
+  border-radius: 7px;
+}
+
+.incoming {
+  background-color: white;
+  align-self: flex-start;
+}
+
+.outgoing {
+  background-color: #dcf8c6;
+  align-self: flex-end;
+}
+
+.message-meta {
+  font-size: 0.75em;
+  color: gray;
+  text-align: right;
+}
+
+.status.read {
+  color: blue;
+}
+
+@media (max-width: 768px) {
+  .chat-list {
+    width: 100%;
+  }
+  .chat-window {
+    display: none; /* We can enhance later for mobile switching */
+  }
+}
